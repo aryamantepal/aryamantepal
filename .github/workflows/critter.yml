@@ -22,3 +22,4 @@ jobs:
       - uses: aryamantepal/git-critters@v1
         with:
           activity: true
+          critter: froakie
